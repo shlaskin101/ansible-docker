@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python/venv
+__pycache__/
+.venv/
+venv/
+
+# Ansible
+.ansible/
+*.retry
+# If you keep secrets in vars files, prefer Ansible Vault. Otherwise ignore them:
+# group_vars/*/vault.yml
+# host_vars/*/vault.yml

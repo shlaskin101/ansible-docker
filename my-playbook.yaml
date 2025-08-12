@@ -1,0 +1,14 @@
+---
+- name: Configure nginx web server
+  hosts: webserver
+  tasks:
+    - name: uninstall nginx server
+      apt:
+        name: nginx=1.26*
+        state: absent
+        update_cache: yes
+
+    - name: stop nginx server
+      service:
+        name: nginx
+        state: stopped
